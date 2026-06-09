@@ -1,0 +1,373 @@
+{
+  "schema_version": 1,
+  "last_verified": "2026-06-09",
+  "companies": [
+    {
+      "id": "aws",
+      "name": "AWS",
+      "scope": "AWS cloud services, developer tools, infrastructure, data, and AI",
+      "official_domains": [
+        "aws.amazon.com"
+      ],
+      "sources": [
+        {
+          "id": "aws-news-blog",
+          "name": "AWS News Blog",
+          "url": "https://aws.amazon.com/blogs/aws/",
+          "feed_url": "https://aws.amazon.com/blogs/aws/feed/",
+          "kind": "product-news",
+          "priority": 1,
+          "notes": "Best source for launches and major service announcements."
+        },
+        {
+          "id": "aws-whats-new",
+          "name": "What's New with AWS",
+          "url": "https://aws.amazon.com/new/",
+          "feed_url": "https://aws.amazon.com/about-aws/whats-new/recent/feed/",
+          "kind": "release-notes",
+          "priority": 2,
+          "notes": "High-volume discovery source; filter aggressively."
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "name": "Google",
+      "scope": "Google AI, Gemini, DeepMind, developer AI tools, and Google Cloud AI",
+      "official_domains": [
+        "blog.google",
+        "deepmind.google",
+        "cloud.google.com",
+        "ai.google.dev"
+      ],
+      "sources": [
+        {
+          "id": "google-ai-blog",
+          "name": "Google AI updates",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/",
+          "kind": "product-news",
+          "priority": 1,
+          "notes": "Broad Google AI, Gemini, research, and product announcements."
+        },
+        {
+          "id": "google-deepmind-blog",
+          "name": "Google DeepMind blog",
+          "url": "https://deepmind.google/blog/",
+          "kind": "research-and-model-news",
+          "priority": 1,
+          "notes": "Flagship model and research announcements."
+        },
+        {
+          "id": "google-cloud-ai-blog",
+          "name": "Google Cloud AI and Machine Learning blog",
+          "url": "https://cloud.google.com/blog/products/ai-machine-learning",
+          "kind": "product-news",
+          "priority": 1,
+          "notes": "Enterprise and developer AI platform announcements."
+        },
+        {
+          "id": "gemini-api-release-notes",
+          "name": "Gemini API release notes",
+          "url": "https://ai.google.dev/gemini-api/docs/changelog",
+          "kind": "release-notes",
+          "priority": 2,
+          "notes": "Technical API verification and discovery."
+        }
+      ]
+    },
+    {
+      "id": "microsoft-ai",
+      "name": "Microsoft AI",
+      "scope": "Microsoft AI models, Copilot, consumer AI, and AI strategy",
+      "official_domains": [
+        "microsoft.ai",
+        "news.microsoft.com",
+        "blogs.microsoft.com"
+      ],
+      "sources": [
+        {
+          "id": "microsoft-ai-blog",
+          "name": "Microsoft AI Blog",
+          "url": "https://microsoft.ai/blog/",
+          "kind": "product-news",
+          "priority": 1,
+          "notes": "Primary source for MAI models and Microsoft AI announcements."
+        },
+        {
+          "id": "microsoft-source-ai",
+          "name": "Microsoft Source: AI",
+          "url": "https://news.microsoft.com/source/topics/ai/",
+          "kind": "newsroom",
+          "priority": 2,
+          "notes": "Broader company AI news and product context."
+        }
+      ]
+    },
+    {
+      "id": "microsoft-azure",
+      "name": "Microsoft Azure",
+      "scope": "Azure cloud platform, infrastructure, data, developer services, and Microsoft Foundry",
+      "official_domains": [
+        "azure.microsoft.com",
+        "learn.microsoft.com"
+      ],
+      "sources": [
+        {
+          "id": "azure-blog",
+          "name": "Microsoft Azure Blog",
+          "url": "https://azure.microsoft.com/en-us/blog/",
+          "kind": "product-news",
+          "priority": 1,
+          "notes": "Major Azure launches, event roundups, and strategy."
+        },
+        {
+          "id": "azure-updates",
+          "name": "Azure Updates",
+          "url": "https://azure.microsoft.com/en-us/updates/",
+          "kind": "release-notes",
+          "priority": 2,
+          "notes": "High-volume service update index; filter aggressively."
+        }
+      ]
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "scope": "GitHub platform, Copilot, Actions, security, collaboration, and developer tooling",
+      "official_domains": [
+        "github.blog",
+        "github.com",
+        "docs.github.com"
+      ],
+      "sources": [
+        {
+          "id": "github-product-news",
+          "name": "GitHub Product News",
+          "url": "https://github.blog/news-insights/product-news/",
+          "kind": "product-news",
+          "priority": 1,
+          "notes": "Best source for major platform and Copilot narratives."
+        },
+        {
+          "id": "github-changelog",
+          "name": "GitHub Changelog",
+          "url": "https://github.blog/changelog/",
+          "feed_url": "https://github.blog/changelog/feed/",
+          "kind": "changelog",
+          "priority": 2,
+          "notes": "Useful discovery and GA/preview status source."
+        }
+      ]
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel",
+      "scope": "Vercel platform, Next.js, AI SDK, v0, deployment, and frontend infrastructure",
+      "official_domains": [
+        "vercel.com"
+      ],
+      "sources": [
+        {
+          "id": "vercel-blog",
+          "name": "Vercel Blog",
+          "url": "https://vercel.com/blog",
+          "kind": "product-news",
+          "priority": 1,
+          "notes": "Major launches, event news, and product strategy."
+        },
+        {
+          "id": "vercel-changelog",
+          "name": "Vercel Changelog",
+          "url": "https://vercel.com/changelog",
+          "kind": "changelog",
+          "priority": 2,
+          "notes": "Frequent feature updates; include only material launches."
+        }
+      ]
+    },
+    {
+      "id": "databricks",
+      "name": "Databricks",
+      "scope": "Databricks data intelligence platform, lakehouse, AI, analytics, governance, and databases",
+      "official_domains": [
+        "databricks.com",
+        "docs.databricks.com"
+      ],
+      "sources": [
+        {
+          "id": "databricks-platform-blog",
+          "name": "Databricks Platform Blog",
+          "url": "https://www.databricks.com/blog/category/platform",
+          "kind": "product-news",
+          "priority": 1,
+          "notes": "Product and platform announcements."
+        },
+        {
+          "id": "databricks-press-releases",
+          "name": "Databricks Press Releases",
+          "url": "https://www.databricks.com/company/newsroom/press-releases",
+          "kind": "newsroom",
+          "priority": 1,
+          "notes": "Major corporate and strategic product announcements."
+        },
+        {
+          "id": "databricks-release-notes",
+          "name": "Databricks Platform Release Notes",
+          "url": "https://docs.databricks.com/aws/en/release-notes/product/",
+          "kind": "release-notes",
+          "priority": 2,
+          "notes": "Detailed feature status and technical verification."
+        }
+      ]
+    },
+    {
+      "id": "palantir-foundry",
+      "name": "Palantir Foundry",
+      "scope": "Palantir Foundry, AIP, Ontology, data integration, applications, and developer tooling",
+      "official_domains": [
+        "palantir.com"
+      ],
+      "sources": [
+        {
+          "id": "palantir-foundry-announcements",
+          "name": "Foundry Announcements",
+          "url": "https://www.palantir.com/docs/foundry/announcements",
+          "kind": "product-news",
+          "priority": 1,
+          "notes": "Curated monthly Foundry and AIP announcements."
+        },
+        {
+          "id": "palantir-foundry-release-notes",
+          "name": "Foundry Release Notes",
+          "url": "https://www.palantir.com/docs/foundry/release-notes",
+          "kind": "release-notes",
+          "priority": 2,
+          "notes": "Detailed product changes and supporting technical facts."
+        }
+      ]
+    },
+    {
+      "id": "langchain",
+      "name": "LangChain",
+      "scope": "LangChain, LangGraph, LangSmith, Deep Agents, and agent engineering products",
+      "official_domains": [
+        "langchain.com",
+        "changelog.langchain.com",
+        "docs.langchain.com"
+      ],
+      "sources": [
+        {
+          "id": "langchain-blog",
+          "name": "LangChain Blog",
+          "url": "https://www.langchain.com/blog",
+          "kind": "product-news",
+          "priority": 1,
+          "notes": "Company announcements and major open-source/product launches."
+        },
+        {
+          "id": "langchain-changelog",
+          "name": "LangChain Changelog",
+          "url": "https://changelog.langchain.com/",
+          "kind": "changelog",
+          "priority": 2,
+          "notes": "LangSmith and framework release discovery."
+        }
+      ]
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "scope": "OpenAI models, API platform, ChatGPT, Codex, agents, research, and company announcements",
+      "official_domains": [
+        "openai.com",
+        "developers.openai.com",
+        "help.openai.com"
+      ],
+      "sources": [
+        {
+          "id": "openai-news",
+          "name": "OpenAI News",
+          "url": "https://openai.com/news/",
+          "feed_url": "https://openai.com/news/rss.xml",
+          "kind": "product-news",
+          "priority": 1,
+          "notes": "Canonical major product, model, research, and company announcements."
+        },
+        {
+          "id": "openai-api-changelog",
+          "name": "OpenAI API Changelog",
+          "url": "https://developers.openai.com/api/docs/changelog",
+          "kind": "changelog",
+          "priority": 2,
+          "notes": "Developer platform implementation details and release status."
+        },
+        {
+          "id": "openai-model-release-notes",
+          "name": "OpenAI Model Release Notes",
+          "url": "https://help.openai.com/en/articles/9624314-model-release-notes",
+          "kind": "release-notes",
+          "priority": 2,
+          "notes": "Model behavior and availability details."
+        }
+      ]
+    },
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "scope": "Claude models, Claude Platform, Claude Code, agents, research, and company announcements",
+      "official_domains": [
+        "anthropic.com",
+        "claude.com",
+        "platform.claude.com",
+        "support.claude.com"
+      ],
+      "sources": [
+        {
+          "id": "anthropic-news",
+          "name": "Anthropic Newsroom",
+          "url": "https://www.anthropic.com/news",
+          "kind": "product-news",
+          "priority": 1,
+          "notes": "Canonical model, product, research, and company announcements."
+        },
+        {
+          "id": "anthropic-platform-release-notes",
+          "name": "Claude Platform Release Notes",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview",
+          "kind": "release-notes",
+          "priority": 2,
+          "notes": "API, SDK, console, and platform implementation details."
+        }
+      ]
+    },
+    {
+      "id": "cloudflare",
+      "name": "Cloudflare",
+      "scope": "Cloudflare developer platform, Workers, AI, networking, security, storage, and infrastructure",
+      "official_domains": [
+        "blog.cloudflare.com",
+        "developers.cloudflare.com",
+        "cloudflare.com"
+      ],
+      "sources": [
+        {
+          "id": "cloudflare-blog",
+          "name": "Cloudflare Blog",
+          "url": "https://blog.cloudflare.com/",
+          "feed_url": "https://blog.cloudflare.com/rss/",
+          "kind": "product-news",
+          "priority": 1,
+          "notes": "Major launches, innovation weeks, security, and infrastructure announcements."
+        },
+        {
+          "id": "cloudflare-changelog",
+          "name": "Cloudflare Developer Changelog",
+          "url": "https://developers.cloudflare.com/changelog/",
+          "kind": "changelog",
+          "priority": 2,
+          "notes": "Detailed developer platform updates; filter aggressively."
+        }
+      ]
+    }
+  ]
+}

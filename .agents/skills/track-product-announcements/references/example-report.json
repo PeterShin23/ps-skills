@@ -1,0 +1,63 @@
+{
+  "title": "Example Product Intelligence Briefing",
+  "subtitle": "Synthetic data for testing the report renderer",
+  "generated_at": "2026-06-09T12:00:00-04:00",
+  "period_start": "2026-05-10",
+  "period_end": "2026-06-09",
+  "executive_summary": "Example Cloud introduced a new agent platform that materially changes how teams deploy long-running workflows.\n\nThis file contains synthetic content. Replace it with researched facts before publishing.",
+  "methodology": "Synthetic test data rendered against the same schema used by researched reports.",
+  "sources_checked": 2,
+  "companies_requested": [
+    "Example Cloud",
+    "Example Data"
+  ],
+  "no_major_updates": [
+    "Example Data"
+  ],
+  "announcements": [
+    {
+      "company": "Example Cloud",
+      "headline": "Example Cloud launches managed agent workflows",
+      "announcement_date": "2026-06-01",
+      "significance_score": 10,
+      "significance_label": "Major",
+      "status": "Public preview",
+      "category": "Agent platform",
+      "summary": "The synthetic launch combines durable execution, managed tools, and deployment controls in one service.",
+      "details": [
+        "Durable agent sessions can resume after interruption.",
+        "Built-in observability records tool calls, state transitions, and costs.",
+        "Teams can attach managed or self-hosted tool endpoints."
+      ],
+      "why_it_matters": "The example illustrates how the report separates feature facts from practical impact and keeps the main source visible.",
+      "implications": [
+        "This may reduce the infrastructure required to operate long-running agents.",
+        "Teams would still need to evaluate lock-in, security boundaries, and preview reliability."
+      ],
+      "availability": "Public preview in selected regions for paid accounts.",
+      "pricing": "Not disclosed.",
+      "limitations": [
+        "Synthetic example only.",
+        "Preview service-level objectives are unspecified."
+      ],
+      "primary_source": {
+        "title": "Synthetic official announcement",
+        "url": "https://example.com/news/managed-agent-workflows"
+      },
+      "supporting_sources": [
+        {
+          "title": "Synthetic documentation",
+          "url": "https://example.com/docs/agents",
+          "publisher": "Example Cloud",
+          "source_type": "official documentation"
+        }
+      ],
+      "confidence": "high",
+      "tags": [
+        "AI",
+        "Agents",
+        "Developer platform"
+      ]
+    }
+  ]
+}

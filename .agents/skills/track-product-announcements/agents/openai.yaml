@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Announcement Tracker"
+  short_description: "Research major technology product announcements"
+  default_prompt: "Use $track-product-announcements to research major recent product releases and produce a sourced HTML briefing."
