@@ -15,7 +15,7 @@ SKILL_DIR = Path(__file__).resolve().parent.parent
 CSS_PATH = SKILL_DIR / "assets" / "report.css"
 JS_PATH = SKILL_DIR / "assets" / "report.js"
 CONFIDENCE_VALUES = {"high", "medium", "low"}
-DEFAULT_OUTPUT_DIRECTORY = Path.home() / "Documents" / "product announcments"
+DEFAULT_OUTPUT_DIRECTORY = Path.home() / "Documents" / "product announcements"
 
 
 def esc(value: object) -> str:
@@ -353,7 +353,7 @@ def build_parser() -> argparse.ArgumentParser:
         type=Path,
         help=(
             "Output HTML path. Defaults to a date-prefixed file in "
-            "~/Documents/product announcments/."
+            "~/Documents/product announcements/."
         ),
     )
     return parser

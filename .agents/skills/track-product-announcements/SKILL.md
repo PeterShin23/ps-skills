@@ -100,7 +100,7 @@ python3 scripts/render_report.py report.json
 By default, the renderer creates:
 
 ```text
-~/Documents/product announcments/YYYY-MM-DD_HHMMSS_product-announcements_PERIOD-START_to_PERIOD-END.html
+~/Documents/product announcements/YYYY-MM-DD_HHMMSS_product-announcements_PERIOD-START_to_PERIOD-END.html
 ```
 
 The generated timestamp appears first so reports sort chronologically by filename. Repeated runs with the same timestamp receive `_2`, `_3`, and later suffixes instead of overwriting an existing report. Use `--output <path>` to override the default.
