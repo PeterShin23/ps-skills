@@ -14,7 +14,7 @@ Research high-impact technology announcements from official sources, verify the 
 3. Read `references/source-registry.json`.
 4. Read `references/significance-rubric.md`.
 5. If the company list changes, update the registry before researching.
-6. Browse official sources, shortlist candidates, verify major items, create report JSON, and render HTML.
+6. Browse official sources, shortlist candidates, verify major items, create report JSON, and render HTML to the required output directory below.
 
 Default to the current calendar day when the user gives no date range. Do not invent activity for a company with no qualifying announcements.
 
@@ -91,19 +91,23 @@ Rank items by significance score, then recency. Add companies with no qualifying
 
 ### 5. Render HTML
 
-Render the report:
+The final HTML report must always be written to `~/Documents/product announcements/`.
+
+Run the renderer without `--output` so it uses that directory:
 
 ```bash
 python3 scripts/render_report.py report.json
 ```
 
-By default, the renderer creates:
+The renderer creates:
 
 ```text
 ~/Documents/product announcements/YYYY-MM-DD_HHMMSS_product-announcements_PERIOD-START_to_PERIOD-END.html
 ```
 
-The generated timestamp appears first so reports sort chronologically by filename. Repeated runs with the same timestamp receive `_2`, `_3`, and later suffixes instead of overwriting an existing report. Use `--output <path>` to override the default.
+The generated timestamp appears first so reports sort chronologically by filename. Repeated runs with the same timestamp receive `_2`, `_3`, and later suffixes instead of overwriting an existing report.
+
+Do not pass `--output` or save the final HTML in the workspace, a temporary directory, or any other location unless the user explicitly requests a different output path. If writing to `~/Documents/product announcements/` requires filesystem approval, request it instead of changing the destination.
 
 The renderer creates a responsive, accessible, print-friendly standalone document with navigation, filters, source links, confidence labels, and readable announcement cards.
 
